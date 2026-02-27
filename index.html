@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>데일리 글로벌 산업·시장 브리핑</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>데일리 글로벌 산업·시장 브리핑</h1>
+      <p>
+        중국 경제 · 미중 관세 · 태양광 · 분리막 · 음료 · 부동산 시장 관련 기사를
+        영어/중국어/한국어 소스에서 수집해 한글로 보여줍니다.
+      </p>
+      <div class="header-meta">
+        <span id="today"></span>
+        <button id="refreshBtn">오늘 기사 새로고침</button>
+      </div>
+    </header>
+
+    <main>
+      <aside class="sidebar">
+        <h2>주제</h2>
+        <div id="topicButtons" class="topic-buttons"></div>
+        <details>
+          <summary>수집 소스(언어별)</summary>
+          <ul class="source-list">
+            <li><strong>영문</strong>: Reuters, Bloomberg, Financial Times, WSJ, CNBC</li>
+            <li><strong>중문</strong>: 新浪财经, 财新, 证券时报, 第一财经</li>
+            <li><strong>국문</strong>: 연합뉴스, 한국경제, 매일경제, 서울경제</li>
+          </ul>
+        </details>
+      </aside>
+
+      <section class="content">
+        <div class="status-row">
+          <h2 id="currentTopicTitle"></h2>
+          <span id="status"></span>
+        </div>
+        <div id="articleContainer" class="article-grid"></div>
+      </section>
+    </main>
+
+    <template id="cardTemplate">
+      <article class="card">
+        <div class="card-head">
+          <span class="lang"></span>
+          <a class="origin-link" target="_blank" rel="noopener noreferrer">원문 보기</a>
+        </div>
+        <h3 class="title"></h3>
+        <p class="summary"></p>
+        <div class="meta"></div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
